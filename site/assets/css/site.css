@@ -1,0 +1,71 @@
+:root {
+  --color-navy: #0c1a2e;
+  --color-gold: #b8893f;
+  --color-cream: #faf6ee;
+  --color-ink: #15191f;
+}
+
+[lang="he"] {
+  font-family: "Frank Ruhl Libre", "David Libre", Georgia, serif;
+  font-feature-settings: "kern" 1;
+  letter-spacing: 0;
+}
+
+[dir="rtl"] {
+  unicode-bidi: isolate;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-navy);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  z-index: 100;
+  font-weight: 600;
+  border-radius: 0 0 0.375rem 0;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+.nav-drawer[hidden] {
+  display: none;
+}
+
+.hero-overlay {
+  background: linear-gradient(180deg, rgba(12, 26, 46, 0.78) 0%, rgba(12, 26, 46, 0.55) 60%, rgba(12, 26, 46, 0.85) 100%);
+}
+
+.divider-gold {
+  height: 2px;
+  width: 4rem;
+  background: var(--color-gold);
+  border: 0;
+  margin: 0;
+}
+
+.campaign-card {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.campaign-card:hover,
+.campaign-card:focus-within {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px rgba(12, 26, 46, 0.25);
+}
+
+.newsletter-status[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

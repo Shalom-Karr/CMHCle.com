@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Title | Chevrah Mevakshei Hashem</title>
+  <meta name="description" content="Chevrah Mevakshei Hashem — a Cleveland Heights beis medrash devoted to Torah, tefilla, and chesed.">
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <meta property="og:title" content="Chevrah Mevakshei Hashem">
+  <meta property="og:description" content="A Cleveland Heights beis medrash — Torah, tefilla, chesed.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/img/og-card.jpg">
+</head>
+<body class="font-sans bg-cream-50 text-ink">
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="bg-cream-50 border-b border-navy-100 sticky top-0 z-40">
+    <div class="container-narrow">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="./" class="flex items-center gap-3 no-underline">
+          <img src="assets/img/logo.png" alt="Chevrah Mevakshei Hashem logo" class="h-12 md:h-14 w-auto object-contain" width="72" height="48">
+          <span class="flex flex-col leading-tight">
+            <span class="text-base md:text-lg font-semibold text-navy-800">Chevrah Mevakshei Hashem</span>
+            <span class="text-xs text-navy-500">Cleveland Heights Beis Medrash</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:block">
+          <ul class="flex items-center gap-6">
+            <li><a href="./" class="nav-link">Home</a></li>
+            <li><a href="pages/events.html" class="nav-link">Events</a></li>
+            <li><a href="pages/donate.html" class="nav-link">Donate</a></li>
+            <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="pages/mikvah.html" class="nav-link">Mikvah</a></li>
+            <li><a href="pages/zmanim.html" class="nav-link">Zmanim</a></li>
+            <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="hidden md:block">
+          <a href="pages/donate.html" class="btn-primary">Donate</a>
+        </div>
+
+        <button type="button" data-nav-toggle aria-controls="mobile-nav" aria-expanded="false" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-navy-800 hover:bg-cream-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
+          <span class="sr-only">Toggle navigation</span>
+          <svg data-icon-open xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg data-icon-close xmlns="http://www.w3.org/2000/svg" class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" data-nav-drawer hidden class="md:hidden border-t border-navy-100 bg-cream-50">
+      <nav aria-label="Mobile" class="container-narrow py-4">
+        <ul class="space-y-1">
+          <li><a href="./" class="nav-link-mobile">Home</a></li>
+          <li><a href="pages/events.html" class="nav-link-mobile">Events</a></li>
+          <li><a href="pages/donate.html" class="nav-link-mobile">Donate</a></li>
+          <li><a href="pages/gallery.html" class="nav-link-mobile">Gallery</a></li>
+          <li><a href="pages/mikvah.html" class="nav-link-mobile">Mikvah</a></li>
+          <li><a href="pages/zmanim.html" class="nav-link-mobile">Zmanim</a></li>
+          <li><a href="pages/contact.html" class="nav-link-mobile">Contact</a></li>
+          <li class="pt-2"><a href="pages/donate.html" class="btn-primary w-full">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- PAGE CONTENT GOES HERE -->
+  </main>
+
+  <footer class="bg-navy-800 text-cream-100 mt-24">
+    <div class="container-narrow py-14 grid gap-10 md:grid-cols-3">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="assets/img/logo.png" alt="" class="h-12 w-auto object-contain" width="72" height="48" aria-hidden="true">
+          <span class="font-serif text-lg text-cream-50">Chevrah Mevakshei Hashem</span>
+        </div>
+        <p lang="he" dir="rtl" class="font-hebrew text-gold-300 text-lg mb-3">חברה מבקשי השם</p>
+        <address class="not-italic text-sm leading-relaxed text-cream-200">
+          3650 Severn Road<br>
+          Cleveland Heights, OH 44118<br>
+          <a href="tel:+14047884308" class="text-cream-100 hover:text-gold-300 no-underline">404-788-4308</a><br>
+          <a href="mailto:chevrahmh@gmail.com" class="text-cream-100 hover:text-gold-300 no-underline">chevrahmh@gmail.com</a>
+        </address>
+        <p class="mt-4 text-xs text-cream-300">Tax Exempt 501(c)(3) &mdash; EIN 99-2456112</p>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-gold-300 mb-4">Quick Links</h2>
+        <ul class="space-y-2 text-sm">
+          <li><a href="pages/donate.html" class="text-cream-100 hover:text-gold-300 no-underline">Donate</a></li>
+          <li><a href="https://shulstation.com/cmh" target="_blank" rel="noopener noreferrer" class="text-cream-100 hover:text-gold-300 no-underline">Zmanim</a></li>
+          <li><a href="https://shulstation.com/cmh" target="_blank" rel="noopener noreferrer" class="text-cream-100 hover:text-gold-300 no-underline">Member Portal</a></li>
+          <li><a href="https://chat.whatsapp.com/Dibk7f6GfppDAcYXHOzMxk" target="_blank" rel="noopener noreferrer" class="text-cream-100 hover:text-gold-300 no-underline">WhatsApp Group</a></li>
+          <li><a href="pages/events.html" class="text-cream-100 hover:text-gold-300 no-underline">Events</a></li>
+          <li><a href="pages/contact.html" class="text-cream-100 hover:text-gold-300 no-underline">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-gold-300 mb-4">Stay Connected</h2>
+        <p class="text-sm text-cream-200 mb-4">Get shul updates, learning schedules, and event announcements.</p>
+        <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="pages/thanks.html" class="space-y-3">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p class="hidden" aria-hidden="true"><label>Leave empty: <input name="bot-field" tabindex="-1"></label></p>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="newsletter-email" type="email" name="email" required placeholder="Your email" class="field flex-1 bg-cream-50 text-ink">
+            <button type="submit" class="btn-primary whitespace-nowrap">Subscribe</button>
+          </div>
+          <p data-newsletter-status hidden class="newsletter-status text-sm text-gold-300"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="border-t border-navy-700">
+      <div class="container-narrow py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream-300">
+        <p>&copy; <span data-current-year>2026</span> Chevrah Mevakshei Hashem. All rights reserved.</p>
+        <a href="https://shalomkarr.pages.dev/" target="_blank" rel="noopener"
+           class="group inline-flex items-center gap-2 self-start sm:self-auto px-3 py-1.5 rounded-full bg-cream-50/5 hover:bg-cream-50/10 border border-cream-50/10 hover:border-cream-50/20 text-cream-300 hover:text-cream-50 transition-colors no-underline">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5 text-gold-400 group-hover:text-gold-300 transition-colors">
+            <path d="M12 2l2.39 7.36H22l-6.18 4.49 2.36 7.36L12 16.71l-6.18 4.5 2.36-7.36L2 9.36h7.61L12 2z"/>
+          </svg>
+          <span class="tracking-wide">Built by</span>
+          <span class="relative font-serif italic font-semibold text-cream-50">
+            Shalom Karr
+            <span aria-hidden="true" class="pointer-events-none absolute inset-x-0 -bottom-0.5 h-px bg-gradient-to-r from-gold-400 via-gold-300 to-cream-200 origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+          </span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-3 w-3 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/newsletter.js" defer></script>
+</body>
+</html>
